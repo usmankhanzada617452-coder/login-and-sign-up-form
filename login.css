@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(135deg, #0d0d0d, #1a1a2e, #0f3460);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 30px 60px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1); /* subtle transparent */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    animation: slideUp 0.8s ease-out;
+}
+
+form input {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    background-color: rgba(255,255,255,0.05);
+    width: 250px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border: 1px solid #1e90ff;
+    box-shadow: 0 0 8px rgba(30,144,255,0.5);
+    outline: none;
+}
+
+form #login-btn {
+    background-color: rgba(255,255,255,0.05);
+    color: #fff;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    letter-spacing: 1.06px;
+    transition: 0.3s;
+}
+
+form #login-btn:hover {
+    background-color: #0d6efd;
+    box-shadow: 0 5px 15px rgba(13,110,253,0.5);
+}
+
+/* Link */
+form a {
+    color: #1e90ff;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+form a:hover {
+    background-color: rgba(30,144,255,0.2);
+}
